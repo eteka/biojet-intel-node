@@ -300,6 +300,19 @@
       "mode": "mock"
     },
     {
+      "timestamp": "2026-11-15T09:31:13.888943+00:00",
+      "airline": "British Airways",
+      "region": "Europe",
+      "signal_type": "Investment",
+      "title": "IAG Invests in African Biomass-to-SAF Developer",
+      "volume_tonnes_annual": 75000,
+      "timeframe": "2027-2032",
+      "url": "https://www.iairgroup.com/saf-africa-investment",
+      "relevance": "Direct investment in African SAF production",
+      "confidence_score": 72,
+      "mode": "mock"
+    },
+    {
       "timestamp": "2026-11-13T16:34:34.431593+00:00",
       "airline": "British Airways",
       "region": "Europe",
@@ -310,19 +323,6 @@
       "url": "https://www.iairgroup.com/saf-africa-investment",
       "relevance": "Direct investment in African SAF production",
       "confidence_score": 73,
-      "mode": "mock"
-    },
-    {
-      "timestamp": "2026-11-13T15:45:02.443099+00:00",
-      "airline": "Air Peace",
-      "region": "West Africa",
-      "signal_type": "MoU Signed",
-      "title": "Air Peace Signs MoU for Nigerian-Produced SAF",
-      "volume_tonnes_annual": 15000,
-      "timeframe": "2026-2028",
-      "url": "https://www.flyairpeace.com/saf-mou",
-      "relevance": "Nigerian carrier commitment - key local demand signal",
-      "confidence_score": 65,
       "mode": "mock"
     }
   ],
@@ -454,7 +454,7 @@
       "mode": "mock"
     },
     {
-      "timestamp": "2026-11-07T17:35:59.758580+00:00",
+      "timestamp": "2026-11-09T09:31:13.888957+00:00",
       "airport": "Addis Ababa Bole (ADD)",
       "country": "Ethiopia",
       "update_type": "Infrastructure Investment",
@@ -463,5 +463,5 @@
       "mode": "mock"
     }
   ],
-  "last_updated": "2026-12-02T05:06:20.465242+00:00"
+  "last_updated": "2026-12-03T09:31:13.889146+00:00"
 }
