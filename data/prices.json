@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-11T00:47:46.059502+00:00",
+    "commodity": "cassava_peel",
+    "currency": "NGN",
+    "price_per_tonne": 22098,
+    "mode": "mock"
+  },
+  {
     "timestamp": "2026-12-09T22:51:24.089930+00:00",
     "commodity": "cassava_peel",
     "currency": "NGN",
@@ -340,13 +347,6 @@
     "commodity": "cassava_peel",
     "currency": "NGN",
     "price_per_tonne": 19364,
-    "mode": "mock"
-  },
-  {
-    "timestamp": "2026-10-20T13:05:45.303269+00:00",
-    "commodity": "cassava_peel",
-    "currency": "NGN",
-    "price_per_tonne": 18844,
     "mode": "mock"
   }
 ]
