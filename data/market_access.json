@@ -92,6 +92,19 @@
       "mode": "mock"
     },
     {
+      "timestamp": "2026-12-09T14:42:32.891316+00:00",
+      "airline": "British Airways",
+      "region": "Europe",
+      "signal_type": "Investment",
+      "title": "IAG Invests in African Biomass-to-SAF Developer",
+      "volume_tonnes_annual": 75000,
+      "timeframe": "2027-2032",
+      "url": "https://www.iairgroup.com/saf-africa-investment",
+      "relevance": "Direct investment in African SAF production",
+      "confidence_score": 75,
+      "mode": "mock"
+    },
+    {
       "timestamp": "2026-12-07T22:51:24.690584+00:00",
       "airline": "Air Peace",
       "region": "West Africa",
@@ -300,7 +313,7 @@
       "mode": "mock"
     },
     {
-      "timestamp": "2026-12-02T00:54:46.483111+00:00",
+      "timestamp": "2026-12-02T14:42:32.891287+00:00",
       "airline": "Ethiopian Airlines",
       "region": "Africa",
       "signal_type": "SAF Commitment",
@@ -309,24 +322,20 @@
       "timeframe": "2025-2030",
       "url": "https://www.ethiopianairlines.com/sustainability/saf-commitment",
       "relevance": "Direct West African market access opportunity",
-      "confidence_score": 95,
-      "mode": "mock"
-    },
-    {
-      "timestamp": "2026-11-30T21:06:19.452522+00:00",
-      "airline": "British Airways",
-      "region": "Europe",
-      "signal_type": "Investment",
-      "title": "IAG Invests in African Biomass-to-SAF Developer",
-      "volume_tonnes_annual": 75000,
-      "timeframe": "2027-2032",
-      "url": "https://www.iairgroup.com/saf-africa-investment",
-      "relevance": "Direct investment in African SAF production",
-      "confidence_score": 79,
+      "confidence_score": 78,
       "mode": "mock"
     }
   ],
   "airport_updates": [
+    {
+      "timestamp": "2026-12-13T14:42:32.891331+00:00",
+      "airport": "Accra Kotoka (ACC)",
+      "country": "Ghana",
+      "update_type": "Policy Announcement",
+      "title": "Ghana Announces SAF Incentive Framework for Kotoka",
+      "status": "Policy Development",
+      "mode": "mock"
+    },
     {
       "timestamp": "2026-12-10T23:16:56.104679+00:00",
       "airport": "Accra Kotoka (ACC)",
@@ -452,16 +461,7 @@
       "title": "Bole Airport to Install SAF Blending Facility by 2027",
       "status": "Approved",
       "mode": "mock"
-    },
-    {
-      "timestamp": "2026-11-24T16:29:48.671136+00:00",
-      "airport": "Addis Ababa Bole (ADD)",
-      "country": "Ethiopia",
-      "update_type": "Infrastructure Investment",
-      "title": "Bole Airport to Install SAF Blending Facility by 2027",
-      "status": "Approved",
-      "mode": "mock"
     }
   ],
-  "last_updated": "2026-12-16T18:29:25.495247+00:00"
+  "last_updated": "2026-12-17T14:42:32.891560+00:00"
 }
